@@ -1,4 +1,4 @@
-package com.duo
+package com.DUO_APP
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate

@@ -1,4 +1,4 @@
-package com.duo
+package com.DUO_APP
 
 import android.app.Application
 import com.facebook.react.PackageList
