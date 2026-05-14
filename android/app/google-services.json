@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "715972707485",
+    "project_id": "duoauthentication",
+    "storage_bucket": "duoauthentication.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:715972707485:android:e7cdc38c1a03b106a3c074",
+        "android_client_info": {
+          "package_name": "com.DUO_APP"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "715972707485-ovd0a2ncvscda5ddnc6n0jlinlfr1i5d.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.DUO_APP",
+            "certificate_hash": "87a72576363f3d565c0714898c778a82923a86ad"
+          }
+        },
+        {
+          "client_id": "715972707485-u24h12uonlhj2621svi9r2so29vhp2th.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.DUO_APP",
+            "certificate_hash": "1436c2fd06117ed550ff86ee8d620cd565664e93"
+          }
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDrUDD5p4-eIAlCKaPAKSg_dAYo6ZWGTQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "715972707485-4ja548k38kti4srmi8ve95sa68dhgnmj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.zone.duo.app"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
